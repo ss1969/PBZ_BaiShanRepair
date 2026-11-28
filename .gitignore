@@ -1,8 +1,0 @@
-.python/
-.venv/
-__pycache__/
-*.py[cod]
-output/
-dist/
-*.sav
-*.zip

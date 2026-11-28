@@ -41,7 +41,7 @@
 
 Release ZIP **包含精简的 Python 3.11.9 x64 运行时、venv 依赖和 Oodle DLL，因此体积较大**。无需安装 Python，无需联网安装依赖。不要删除 `.python` 或 `.venv`；启动时自动刷新 venv 路径，支持整体移动。需要 Windows x64 和可写工具目录。
 
-源码仓库不含 Python 运行时。源码运行需自行准备 64 位 Python 3.9+、`cryptography` 及本目录 DLL；已验证环境为 Python 3.11 x64。
+源码仓库也包含 `.python` 和 `.venv`，克隆后可直接运行 `start.cmd`，无需安装 Python。若自行使用系统 Python，则需准备 64 位 Python 3.9+、`cryptography` 及本目录 DLL；已验证环境为 Python 3.11 x64。
 
 ```console
 python -m pip install "cryptography>=42,<51"
@@ -73,7 +73,7 @@ Keys are extracted from the local game executable and authenticated, never bundl
 
 The portable Release **is larger because it bundles a trimmed Python 3.11.9 x64 runtime, venv dependencies and the Oodle DLL**. No Python installation or dependency download is needed. Retain `.python` and `.venv`. The launcher refreshes venv paths after relocation. Windows x64 and a writable tool directory are required. Chinese Windows UI uses Chinese prompts; other UI languages use English.
 
-Steam and EOS paths are discovered automatically. EOS is tested; Steam is not yet tested. Unsupported game builds or save states may be rejected. The source repository excludes the Python runtime; source users need 64-bit Python 3.9+, `cryptography`, and the bundled decoder. Python 3.11 x64 is the tested environment.
+Steam and EOS paths are discovered automatically. EOS is tested; Steam is not yet tested. Unsupported game builds or save states may be rejected. The repository includes `.python` and `.venv`: after cloning, run `start.cmd` without installing Python. Using a separate system interpreter requires 64-bit Python 3.9+, `cryptography`, and the bundled decoder. Python 3.11 x64 is the tested environment.
 
 ## References / 引用
 
